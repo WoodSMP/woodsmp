@@ -1,0 +1,2 @@
+# woodsmp
+WoodSMP resource pack
